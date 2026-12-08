@@ -1,4 +1,4 @@
-package academy.devdojo.maratonajava.javacore.Vio.test;
+package academy.devdojo.maratonajava.javacore.Vio;
 
 import java.io.File;
 import java.io.FileWriter;

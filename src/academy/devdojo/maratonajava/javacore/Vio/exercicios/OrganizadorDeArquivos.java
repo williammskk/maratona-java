@@ -1,4 +1,4 @@
-package academy.devdojo.maratonajava.javacore.Vio.test.exercicios;
+package academy.devdojo.maratonajava.javacore.Vio.exercicios;
 
 import java.io.File;
 import java.io.IOException;
